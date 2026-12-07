@@ -8,9 +8,9 @@ Plateforme de formations vidéo ASSAR avec NextAuth.js avec le Credentials Provi
 git clone https://github.com/Abdoulaye-Thespy/assartraining.git
 cd assartraining
 git checkout v0/assar-training-platform
-npm install
+pnpm install
 cp .env.example .env.local
-npm run dev
+pnpm dev
 ```
 
 Ouvrir `http://localhost:3000`.
@@ -67,8 +67,8 @@ Pour la production, remplacer `APP_BASE_URL` par l’URL canonique et ajouter le
 ## Scripts
 
 ```bash
-npm run dev
-npm run build
-npm run start
-npm run lint
+pnpm dev
+pnpm build
+pnpm start
+pnpm lint
 ```
