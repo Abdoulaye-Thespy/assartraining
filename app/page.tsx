@@ -197,7 +197,7 @@ export default function Home() {
                 <LogIn data-icon="inline-start" /> Se connecter
               </button>
             )}
-            {!user && <a href="/signup" className="hidden rounded-full border border-[#b9d9ca] bg-white px-4 py-2.5 text-sm font-bold text-[#006a4e] hover:bg-[#e7f2ed] sm:inline-flex">Créer un compte</a>}
+            {!user && <a href="/signup" className="hidden rounded-full border border-[#b9d9ca] bg-white px-4 py-2.5 text-sm font-bold text-[#006a4e] hover:bg-[#e7f2ed] sm:inline-flex">Accès sur invitation</a>}
             <button
               className="rounded-lg p-2 md:hidden"
               onClick={() => setMenuOpen(!menuOpen)}
@@ -222,7 +222,7 @@ export default function Home() {
               <a href="#about" onClick={() => setMenuOpen(false)}>
                 À propos
               </a>
-              {!user && <a href="/signup" onClick={() => setMenuOpen(false)} className="text-left text-[#006a4e]">Créer un compte</a>}
+              {!user && <a href="/signup" onClick={() => setMenuOpen(false)} className="text-left text-[#006a4e]">Accès sur invitation</a>}
               <button
                 className="text-left text-[#006a4e]"
                 onClick={() => {
